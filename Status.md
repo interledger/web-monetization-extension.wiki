@@ -8,8 +8,8 @@
 
 ![Firefox](https://img.shields.io/amo/v/web-monetization-extension?label=Firefox&logo=firefoxbrowser&style=for-the-badge)
 
-![Firefox add-on users](https://img.shields.io/amo/users/web-monetization-extension?label=Users&logo=firefoxbrowser)
-![Firefox add-on Stars](https://img.shields.io/amo/stars/web-monetization-extension?label=Stars&logo=firefoxbrowser)
+![Firefox add-on users](https://img.shields.io/amo/users/web-monetization-extension?label=Users)
+![Firefox add-on Stars](https://img.shields.io/amo/stars/web-monetization-extension?label=Stars)
 
 ---
 
