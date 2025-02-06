@@ -22,4 +22,5 @@
 ---
 
 ![GitHub](https://img.shields.io/github/v/release/interledger/web-monetization-extension?sort=semver&filter=v*&display_name=release&label=GitHub&logo=github&style=for-the-badge)
+
 ![GitHub Users](https://img.shields.io/github/downloads/interledger/web-monetization-extension/total?label=Users)
