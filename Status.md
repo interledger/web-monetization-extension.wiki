@@ -13,6 +13,10 @@
 
 ---
 
+![Safari](https://img.shields.io/itunes/v/6754325288?label=Safari&logo=safari&style=for-the-badge)
+
+---
+
 ![Edge](https://img.shields.io/badge/dynamic/json?label=MS+Edge&prefix=v&query=$.version&url=https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/imjgemgmeoioefpmfefmffbboogighjl&style=for-the-badge)
 
 ![Edge store users](https://img.shields.io/badge/dynamic/json?label=Users&query=$.activeInstallCount&url=https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/imjgemgmeoioefpmfefmffbboogighjl)
